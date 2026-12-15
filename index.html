@@ -304,7 +304,7 @@ const DATA = {
     // ---- REAL: Mixpanel Web Cohort + Bonds Funnel, day 1-14 sums (export 2026-05-01 -> 2026-12-15) ----
     registrations:[4056, 3270, 2227, 1823],          // A. Registrations (1-14)
     appInstalls:  [1572, 1235, 869, 713],            // B. Installs from Web (1-14)
-    homepage: { fd:[2527, 2366, 1857, 1730], bonds:[null, null, null, null] },  // FD Home row hidden; Bonds Home = "SB Web Home Page Traffic" DEDUP - pending board read for D1-14
+    homepage: { fd:[2527, 2366, 1857, 1730], bonds:[10131, 9941, 10074, 12199] },  // FD Home row hidden; Bonds Home = "SB Web Home Page Traffic" DEDUP distinct users D1-14 (bond_home_page_desktop unique)
     fd: {
       newUsers:     [319, 313, 289, 240],            // C. First Time FD (1-14)
       nuAum:        [3.04, 2.88, 3.2, 2.54],         // D. First Time FD AUM (Rs Cr, 1-14)
@@ -314,7 +314,7 @@ const DATA = {
     bonds: {
       newUsers:     [170, 163, 167, 167],            // C. Bonds NU (1-14)
       nuAum:        [3.56, 3.81, 3.25, 3.83],        // D. Bonds NU AUM (Rs Cr, 1-14)
-      totalUsers:   [null, null, null, null],        // E. Total Bonds Users - DEDUP, cannot be summed; pending board read for D1-14
+      totalUsers:   [404, 411, 406, 488],            // E. Total Bonds Users - DEDUP distinct users, D1-14 (SB_PAYMENT_DONE unique, devicePlatform = PLATFORM_WEB)
       totalUsersAum:[14.04, 14.65, 12.22, 19.98],    // F. Total Bond Users AUM (Rs Cr, 1-14)
     },
   },
